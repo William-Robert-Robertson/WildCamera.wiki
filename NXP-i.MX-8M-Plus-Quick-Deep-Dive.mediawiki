@@ -72,6 +72,14 @@ bytesatwork in Winterthur also produce a [https://www.bytesatwork.io/en/product/
 
 For prototyping, they provide the [https://www.bytesatwork.io/en/product/bytedevkit-3/ byteDEVKIT 3]
 
+== Other Boards...==
+
+The [https://debix.io/hardware/model-b.html DEBIX Model B] is the same as the DEBIX Model A but with an extended industrial temperature range.
+
+The [https://debix.io/hardware/model-c.html DEBIX Model C] uses the NXP i.MX 93 series SoM (the NXP i.MX9352) with significantly lower power consumption than the i.MX 8M Plus.
+
+The [https://debix.io/hardware/model-s.html DEBIX Model S] uses the NXP i.MX 6ULL with even lower power consumption.
+
 == Roll Your Own Linux==
 
 All sounding too good to be true...?
