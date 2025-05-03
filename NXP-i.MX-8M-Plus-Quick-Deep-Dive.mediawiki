@@ -60,6 +60,8 @@ To connect a Debix SOM A I/O to a Debix camera requires a [https://debix.io/hard
 
 The schematic for the DEBIX Camera Adapter Board [https://debix.io/Uploads/Temp/file/20230504/EMB-AS-08_V1.0-SCH.pdf here] shows the two connectors (labeled J1 and J2), 3 0.1 uF decoupling capacitors (labelled C1, C2 and C3), a resistor (labelled R1) and a 24MHz clock generator (labelled X1).
 
+The RPi camera modules seem to include the 24 MHz clock generator on the camera module itself - for example the [https://datasheets.raspberrypi.com/camera/camera-module-3-schematics.pdf PRI Cam V3]
+
 By now you're probably getting a bit confused by some of the naming:
 
 the "Debix Model A" and the "Debix S0M A" are not the same board 😉
