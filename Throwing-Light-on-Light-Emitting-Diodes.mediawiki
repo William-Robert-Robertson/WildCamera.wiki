@@ -1,8 +1,8 @@
 == Throwing Light on Light Emitting Diodes ==
 
-Early-on in their development, LEDs had fairly limited light output - the output of the first LEDs was so limited that it was difficult to see them in daylight.
+Early-on in their development, LEDs had fairly limited light output - the output of the first visible LEDs was so limited that it was difficult to see them in daylight.
 
-The range of colours was also limited - the first commercial LEDs produced only IR (Infra Red) light then gradually red and green became available.
+The range of colours was also limited - the first commercial LEDs produced only IR (Infra Red) light not visible light - then gradually red and green also became available - with yellow achieved by mixing red and green light - but for many years the light output of LEDs remained vary limited and much lower than could be achieved by conventional light bulbs.
 
 Modern semiconductor structures have brought LEDs that are much brighter than before, much more efficient than before and available in a much wider choice of wavelengths - and so a much wider choice of colours - than before.
 
