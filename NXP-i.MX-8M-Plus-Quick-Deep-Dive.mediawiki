@@ -50,7 +50,7 @@ The SoM (System on Module) A provides the NXP i.MX 8M Plus on a small circuit bo
 
 The upstream device tree for the Debix SoM A is [https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/arm64/boot/dts/freescale/imx8mp-debix-som-a.dtsi here]
 
-The upstream device tree for the Debix SoM A mounted on the Debix SoM A I/O= board is [https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/arm64/boot/dts/freescale/imx8mp-debix-som-a-bmb-08.dts here]
+The upstream device tree for the Debix SoM A mounted on the Debix SoM A I/O board is [https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/arch/arm64/boot/dts/freescale/imx8mp-debix-som-a-bmb-08.dts here]
 
 The Debix SOM A I/O Board uses yet another camera connector 🙈
 
