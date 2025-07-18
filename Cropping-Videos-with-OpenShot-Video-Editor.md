@@ -1,4 +1,5 @@
 Cropping Videos with OpenShot Video Editor
+19 July 2025 - Tested With OpenShot Version 3.3.0|0.4.0
 
 From:
 https://www.reddit.com/r/OpenShot/comments/tc8t0q/how_do_i_crop_video/
