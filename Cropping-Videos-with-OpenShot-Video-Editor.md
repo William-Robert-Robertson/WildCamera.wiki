@@ -1,4 +1,4 @@
-Croping Videos with OpenShot Video Editor
+Cropping Videos with OpenShot Video Editor
 
 From:
 https://www.reddit.com/r/OpenShot/comments/tc8t0q/how_do_i_crop_video/
