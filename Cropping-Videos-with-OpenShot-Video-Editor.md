@@ -20,5 +20,6 @@ Scale -> Right Click -> None
 
 To perform a Crop you need to use the "Crop" Effect. Click on the Effects tab, find the Crop effect, now drag it onto your clip. You will see the Crop effect icon on the clip (letter C in a small box). Click on it and you will note the properties of the Crop effect. Adjust the properties until you get the desired effect.
 
-
 Under Crop settings, change the value of "Resize Image" from "No" to "Yes" and it will eliminate the blank space you cropped out and re-center the video, albeit with the same aspect ratio and resolution as the original (so it will sort of zoom in on the cropped area as opposed to making the video resolution smaller)
+
+To cut, select the scissors icon, use the right and loft arrow keys then right click -> Slice all
