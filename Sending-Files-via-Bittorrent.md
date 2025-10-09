@@ -4,7 +4,7 @@ https://transmissionbt.com/
 
 File -> New -> Select a file or a folder
 
-If a folder is selected there must be something in it.
+If a folder is selected there must be something in it otherwise an error occurrs.
 
 Send the receiving person the torrent file created above - e.g.
 
