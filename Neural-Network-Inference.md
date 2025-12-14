@@ -16,7 +16,7 @@ To address this, categorisation by neural networks into the following categories
 
 ### Forest Environment
 
-| Category        |                                                                                                               |
+| Category        | Description                                                                                                   |
 | --------------- | ------------------------------------------------------------------------------------------------------- |
 | Mammal          | Dormouse (family *Gliridae*), squirrel (family *Sciuridae*), tree rooting bats (family *Vespertilionidae*).   |
 | Bird            | Avian species - usually passerine species.                                                                    |
@@ -26,7 +26,7 @@ Juvenile dormice (family *Gliridae*) typically do not leave the nest holes until
 
 ### Urban Environment
 
-| Category        |                                                                                                                  |
+| Category        | Description                                                                                                      |
 | --------------- | ---------------------------------------------------------------------------------------------------------------- |
 | Mammal          | Dormouse (family *Gliridae*), squirrel (family *Sciuridae*).                                  |
 | Bird            | Avian species.                                                                                                    |
