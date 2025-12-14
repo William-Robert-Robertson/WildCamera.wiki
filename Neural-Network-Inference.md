@@ -1,5 +1,5 @@
 
-WildCamera will be the first wildlife camera able to carry out neural network inference on the camera itself.
+WildCamera will be the first wildlife camera able to carry out neural network inference in the field.
 
 ## Requirements from Ecologists
 
@@ -67,6 +67,8 @@ This is a brief overview of the NPUs (Neural Processing Units) integrated into s
 | ST STM32MP25                                  | 1.35 TOPS                               |
 
 GOPS (Giga Operations Per Second) or TOPS (Tera operations Per Second) gives only a very vague indication of what the performance in real-world scenarios is likely to be - other factors play a very strong role.
+
+NN inference on central processor cores consumes vastly more time and electrical energy than NN inference on hardware NPUs and so is not a viable option.
 
 ## Notes
 
