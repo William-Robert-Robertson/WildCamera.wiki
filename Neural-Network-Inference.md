@@ -56,7 +56,7 @@ This is a brief overview of the NPUs (Neural Processing Units) integrated into s
 
 | MPU                                           | NPU                                     |
 | --------------------------------------------- | --------------------------------------- |
-| Texas Instruments TI AM67A on the BeagleY-AI  | c. 4 TOPS NPU (MMA in TI documentats)   |
+| Texas Instruments TI AM67A on the BeagleY-AI  | c. 4 TOPS NPU (MMA in TI documents)     |
 | NXP i.MX 8M Plus                              | 2 to 3 TOPS                             |
 | ST STM32MP25                                  | 1.35 TOPS                               |
 
