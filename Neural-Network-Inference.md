@@ -1,7 +1,7 @@
 
 WildCamera will be the first wildlife camera able to carry out simple neural network inference on the camera itself.
 
-# Efficiency
+### Efficiency
 
 The electrical power, compute power and fast RAM available will all be limited and so only simple neural network inference will be carried out on the camera itself. Neural network inference for advanced tasks requiring much deeper neural networks which require much more electrical power, much more compute power and much larger quantities of fast RAM will be done later on more powerful machines.
 
@@ -12,6 +12,43 @@ _"For example, when running the Ultralytics YOLOv8n model at **256 by 256 resolu
 https://www.ultralytics.com/customers/embedded-vision-ai-with-ultralytics-yolo-and-stmicroelectronics-mcu
 
 The above results were for colour images. Optimisation for the monochrome images available at night-time may give better performance. The ST [Getting Started Object Detection](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) example uses only RGB888 images.
+
+### Requirements from Ecologists
+
+On proprietary wildlife cameras, PIR sensors are often activated by unwanted activation sources - the main ones are:
+
+| Environment     | Unwanted Activation Sources                                    |
+| --------------- | -------------------------------------------------------------- |
+| Forest          | sun-warmed foliage and branches moving in the wind, birds      |
+| Urban           | people passing at a distance, vehicles passing at a distance   |
+
+video from these unwanted activations consumes storage space on the camera and consumes time as ecologists sift through it manually.
+
+Video may be colour video during the day or monochrome InfraRed (IR) video at night.
+
+Forest
+
+| Category        |                                     |
+| --------------- | -------------------------------------------------------------- |
+| Mammal          | sun-warmed foliage and branches moving in the wind, birds      |
+| Bird            | people passing at a distance, vehicles passing at a distance   |
+| Background      | foliage and branches moving in the wind   |
+
+Urban 
+
+| Category        |                                     |
+| --------------- | -------------------------------------------------------------- |
+| Mammal          | sun-warmed foliage and branches moving in the wind, birds      |
+| Bird            | people passing at a distance, vehicles passing at a distance   |
+| Background      | Humans   |
+
+In *forest* environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
+
+| Categorisation Error             | Severity                                                                     |
+| -------------------------------- | ---------------------------------------------------------------------------- |
+| Human classed as Mammal          | Very Low                                                                     |
+| Bird classed as Mammal           | Moderate - storage may fill with videos of birds investigating nest holes    |
+| Mammal classed Background        | Very high - data would be lost                                               |
 
 ### Overview of MPU NPUs
 
@@ -25,6 +62,6 @@ This is a brief overview of the NPUs (Neural Processing Units) integrated into s
 
 GOPS (Giga Operations Per Second) or TOPS (Tera operations Per Second) gives only a very vague indication of what the performance in real-world scenarios is likely to be - other factors play a very strong role.
 
-# Notes
+### Notes
 
 Neural-ART Accelerator is a trademark of ST.
