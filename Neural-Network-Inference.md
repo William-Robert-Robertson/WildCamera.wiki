@@ -28,19 +28,19 @@ Video may be colour video during the day or monochrome InfraRed (IR) video at ni
 
 Forest
 
-| Category        |                                     |
-| --------------- | -------------------------------------------------------------- |
-| Mammal          | sun-warmed foliage and branches moving in the wind, birds      |
-| Bird            | people passing at a distance, vehicles passing at a distance   |
-| Background      | foliage and branches moving in the wind   |
+| Category        |                                                                                                      |
+| --------------- | ---------------------------------------------------------------------------------------------------- |
+| Mammal          | Dormouse (family *Gliridae*), squirrel (family *Sciuridae*) - juvenile or adult                      |
+| Bird            | Avian species - usually passerine species                                                            |
+| Background      | foliage and branches moving in the wind, possibly people on paths at a distance (lower likelihood)   |
 
 Urban 
 
-| Category        |                                     |
-| --------------- | -------------------------------------------------------------- |
-| Mammal          | sun-warmed foliage and branches moving in the wind, birds      |
-| Bird            | people passing at a distance, vehicles passing at a distance   |
-| Background      | Humans   |
+| Category        |                                                                                                                  |
+| --------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Mammal          | Dormouse (family *Gliridae*), squirrel (family *Sciuridae*) - juvenile or adult                                  |
+| Bird            | Avian species                                                                                                    |
+| Background      | Humans passing at a distance, vehicles passing at a distance, possibly branches and foliage moving in the wind   |
 
 In *forest* environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
 
