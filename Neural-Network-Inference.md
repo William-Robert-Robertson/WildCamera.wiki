@@ -14,7 +14,7 @@ Video from these unwanted activations consumes storage space on the camera and c
 
 To address this, categorisation by neural networks into the following categories is being investigated:
 
-### Forest Environment
+### Categorisation in Forest Environments
 
 | Category        | Description                                                                                                   |
 | --------------- | ------------------------------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@ To address this, categorisation by neural networks into the following categories
 
 Juvenile dormice (family *Gliridae*) typically do not leave the nest holes until they are able to climb - by this stage they have fur, their eyes are open and they have an appearance similar to adults. Juvenile tree dwelling bats (family *Vespertilionidae*) typically do not leave a roost until they are able to fly.
 
-### Urban Environment
+### Categorisation in Urban Environments
 
 | Category        | Description                                                                                                      |
 | --------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -34,7 +34,9 @@ Juvenile dormice (family *Gliridae*) typically do not leave the nest holes until
 
 (Initially, training and testing will be done with video which includes two dormouse species - *Muscardinus avellanarius* and *Eliomys quercinus*, moving branches and foliage and humans and vehicles at a distance.)
 
-In _forest_ environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
+### Categorisation Errors in Forest Environments
+
+In forest environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
 
 | Categorisation Error             | Severity                                                                     |
 | -------------------------------- | ---------------------------------------------------------------------------- |
