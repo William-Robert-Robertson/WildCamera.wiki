@@ -11,9 +11,7 @@ _"For example, when running the Ultralytics YOLOv8n model at **256 by 256** reso
 
 https://www.ultralytics.com/customers/embedded-vision-ai-with-ultralytics-yolo-and-stmicroelectronics-mcu
 
-The above were for colour images - with monochrome images at night time 
-
-The ST [Getting Started Object Detection](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) example uses only RGB888 images.
+The above were for colour images - with optimisation for monochrome images at night time better performance may be possible. The ST [Getting Started Object Detection](https://github.com/STMicroelectronics/STM32N6-GettingStarted-ObjectDetection) example uses only RGB888 images.
 
 ### Overview of MPUs
 
