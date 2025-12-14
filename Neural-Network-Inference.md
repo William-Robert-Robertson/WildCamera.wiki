@@ -74,5 +74,5 @@ NN inference on central processor cores consumes vastly more time and electrical
 
 ## Notes
 
-Neural-ART Accelerator is a trademark of ST.
+Neural-ART Accelerator is a trademark of ST. \
 MMA is an abbreviation for Matrix Multiplication Accelerator in Texas Instruments documents.
