@@ -1,5 +1,5 @@
 
-WildCamera will be the first wildlife camera able to carry out simple neural network inference on the camera itself.
+WildCamera will be the first wildlife camera able to carry out neural network inference on the camera itself.
 
 ### Efficiency
 
