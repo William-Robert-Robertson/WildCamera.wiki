@@ -34,7 +34,7 @@ Juvenile dormice (family *Gliridae*) typically do not leave the nest holes until
 
 (Initially, training and testing will be done with video which includes two dormouse species - *Muscardinus avellanarius* and *Eliomys quercinus*, moving branches and foliage and humans and vehicles at a distance.)
 
-In *forest* environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
+In _forest_ environments, cameras can often be positioned to face away from paths and roadways - avoiding unwanted activations by humans on paths and by vehicles. The severity of NN categorisation errors in forest environments is:
 
 | Categorisation Error             | Severity                                                                     |
 | -------------------------------- | ---------------------------------------------------------------------------- |
