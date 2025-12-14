@@ -20,7 +20,7 @@ To address this, categorisation by neural networks into the following categories
 | --------------- | ------------------------------------------------------------------------------------------------------- |
 | Mammal          | Dormouse (family *Gliridae*), squirrel (family *Sciuridae*), tree rooting bats (family *Vespertilionidae*).   |
 | Bird            | Avian species - usually passerine species.                                                                    |
-| Background      | Foliage and branches moving in the wind, possibly people on paths at a distance (lower likelihood).           |
+| Background      | Foliage and branches moving in the wind, with a lower likelihood of people on paths at a distance.            |
 
 Juvenile dormice (family *Gliridae*) typically do not leave the nest holes until they are able to climb - by this stage they have fur, their eyes are open and they have an appearance similar to adults. Juvenile tree dwelling bats (family *Vespertilionidae*) typically do not leave a roost until they are able to fly.
 
