@@ -5,7 +5,7 @@ WildCamera will be the first wildlife camera able to carry out simple neural net
 
 The electrical power, compute power and RAM available will all be limited and so only simple neural network inference will be carried out on the camera itself. Neural network inference for advanced tasks requiring much deeper neural networks which require much more electrical power, much more compute power and much more fast RAM will be done later on more powerful machines.
 
-A rough estimate of what is possible using the Neural-ART Accelerator on the ST STM32N6x7 MCU is given in this article:
+A rough estimate of what is possible using the 600 GOPS Neural-ART Accelerator on the ST STM32N6x7 MCU is given in this article:
 
 _"For example, when running the Ultralytics YOLOv8n model at **256 by 256** resolution on the STM32N6, the system reached **34 frames per second** with each inference taking about 29 milliseconds. Power measurements showed it used only **9.4 millijoules per inference**, making it well-suited for real-time vision tasks on low-power devices."_ (Will's emphasis.)
 
